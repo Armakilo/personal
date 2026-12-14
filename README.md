@@ -1,2 +1,5 @@
 # itspersonnel
-Repository for personal projects
+Repository for smaller personal projects that don't need a whole repo.
+
+Contents:
+* Neovim dotfiles
