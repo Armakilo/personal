@@ -1,9 +1,7 @@
 # Armakilo/personal
-Repository for smaller personal projects that don't need a whole repo.
+Repository for smaller personal projects that don't warrant a whole repo.
 
-Contents:
-
-##Neovim dotfiles
+## Neovim dotfiles
 
 Prerequisites to use configuration:
 * npm
